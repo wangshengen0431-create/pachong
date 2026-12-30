@@ -1,0 +1,155 @@
+{
+  "opus_id": "1151713081218301953",
+  "cv_id": "44508453",
+  "comment_type": 12,
+  "comment_oid": "44508453",
+  "url": "https://www.bilibili.com/opus/1151713081218301953?plat_id=5&share_from=article&share_medium=android&share_plat=android&share_session_id=a12f9413-7e64-4c3f-89ee-d15cfa1fd67f&share_source=COPY&share_tag=s_i&spmid=dt.opus-detail.0.0&timestamp=1798297835&unique_k=YRN3IPb",
+  "title": "Python爬虫项目案例大集合：30个实例助你掌握爬虫技巧",
+  "author": {
+    "mid": 550725515,
+    "name": "阿庆有点懵",
+    "pub_time": "2025年12月29日 15:14",
+    "pub_ts": "1766992498"
+  },
+  "stats": {
+    "like": 7,
+    "coin": 5,
+    "favorite": 9,
+    "comment": 13,
+    "forward": 0
+  },
+  "image_count": 4,
+  "images": [
+    "https://i0.hdslb.com/bfs/new_dyn/afd24dba7288433140468d0bac226b38550725515.jpg",
+    "https://i0.hdslb.com/bfs/new_dyn/a39f8e65503b17d6395623796c106a02550725515.jpg",
+    "https://i0.hdslb.com/bfs/new_dyn/884b4bd71eeb5c4d93e0d86375a749f1550725515.jpg",
+    "https://i0.hdslb.com/bfs/new_dyn/865799e2f5e1f72de754dae7516675ad550725515.jpg"
+  ],
+  "paragraphs": [
+    {
+      "type": "text",
+      "content": "在当今大数据时代，数据采集已成为各行各业获取信息的重要途径。Python作为一门简洁而强大的编程语言，凭借其丰富的库和工具，成为了网络爬虫开发的首选。今天，我们将为大家带来30个Python爬虫项目案例，帮助大家从入门到精通，掌握爬虫技巧！"
+    },
+    {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/new_dyn/afd24dba7288433140468d0bac226b38550725515.jpg"
+    },
+    {
+      "type": "text",
+      "content": "一、基础爬虫"
+    },
+    {
+      "type": "text",
+      "content": "基础爬虫是学习Python爬虫的第一步，通过这些案例，你可以熟悉Python的基本语法和爬虫原理。"
+    },
+    {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/new_dyn/a39f8e65503b17d6395623796c106a02550725515.jpg"
+    },
+    {
+      "type": "text",
+      "content": "27270图片爬取：通过URL获取网页内容，提取图片链接并下载。"
+    },
+    {
+      "type": "text",
+      "content": "二、requests方式爬虫"
+    },
+    {
+      "type": "text",
+      "content": "requests库是Python中常用的HTTP库，通过以下案例，你可以掌握如何使用requests进行数据爬取。"
+    },
+    {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/new_dyn/884b4bd71eeb5c4d93e0d86375a749f1550725515.jpg"
+    },
+    {
+      "type": "text",
+      "content": "三、进阶爬虫技巧"
+    },
+    {
+      "type": "text",
+      "content": "除了基础爬虫和requests方式爬虫外，还有一些进阶技巧可以帮助你更高效地爬取数据。"
+    },
+    {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/new_dyn/865799e2f5e1f72de754dae7516675ad550725515.jpg"
+    },
+    {
+      "type": "text",
+      "content": "四、使用特定框架爬虫"
+    },
+    {
+      "type": "text",
+      "content": "对于更复杂的爬虫需求，可以使用特定的框架来简化开发流程。"
+    },
+    {
+      "type": "text",
+      "content": "五、自动化软件测试工具进行爬虫"
+    },
+    {
+      "type": "text",
+      "content": "自动化软件测试工具也可以用于爬虫开发，提高开发效率。"
+    },
+    {
+      "type": "text",
+      "content": "这些案例涵盖了从基础到进阶的爬虫技巧，通过实际操作这些项目，你可以逐步掌握Python爬虫的开发流程和技术要点。无论是学习数据采集、数据分析还是自动化测试，这些案例都将为你提供宝贵的实践经验。快来动手实践吧！"
+    },
+    {
+      "type": "text",
+      "content": "获取方式："
+    },
+    {
+      "type": "text",
+      "content": "一键三连+关注（重点）"
+    },
+    {
+      "type": "text",
+      "content": "评论区留下痕迹：“已关学习”（重点）"
+    }
+  ],
+  "fetched_comments_count": 6,
+  "comments": [
+    {
+      "rpid": 286843074112,
+      "user": "嗷嗷哆哆",
+      "like": 2,
+      "time": "2025-12-29 15:42:22",
+      "message": "已关学习"
+    },
+    {
+      "rpid": 286841896336,
+      "user": "龙龙JDA",
+      "like": 2,
+      "time": "2025-12-29 15:26:19",
+      "message": "已关学习"
+    },
+    {
+      "rpid": 290984795233,
+      "user": "凉凉三十一",
+      "like": 1,
+      "time": "2026-02-23 18:41:42",
+      "message": "已关学习"
+    },
+    {
+      "rpid": 286841618352,
+      "user": "程序员比巴布",
+      "like": 1,
+      "time": "2025-12-29 15:22:08",
+      "message": "已关学习"
+    },
+    {
+      "rpid": 286841547120,
+      "user": "楸木泪光",
+      "like": 1,
+      "time": "2025-12-29 15:21:03",
+      "message": "已关学习"
+    },
+    {
+      "rpid": 286841413264,
+      "user": "阿庆有点懵",
+      "like": 0,
+      "time": "2025-12-29 15:20:15",
+      "message": "一键三连+关注（重点）评论区留下痕迹：“已关学习”（重点）"
+    }
+  ]
+}
